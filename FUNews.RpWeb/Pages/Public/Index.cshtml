@@ -1,0 +1,121 @@
+@page
+@model FUNews.RpWeb.Pages.Public.IndexModel
+@{
+    ViewData["Title"] = "FU News Management System";
+}
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-12">
+            <div class="jumbotron bg-primary text-white text-center py-5 mb-4">
+                <h1 class="display-4">FU News Management System</h1>
+                <p class="lead">Stay updated with the latest news from FPT University</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Search Section -->
+    <div class="row mb-4">
+        <div class="col-md-8 mx-auto">
+            <form method="get" class="d-flex">
+                <input type="text" name="searchTerm" class="form-control me-2" placeholder="Search news articles..." value="@Model.SearchTerm">
+                <button type="submit" class="btn btn-outline-primary">Search</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- News Articles -->
+    <div class="row">
+        @if (Model.NewsArticles != null && Model.NewsArticles.Any())
+        {
+            @foreach (var article in Model.NewsArticles)
+            {
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">@article.NewsTitle</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">@article.Headline</h6>
+                            <p class="card-text">
+                                @if (!string.IsNullOrEmpty(article.NewsContent))
+                                {
+                                    @(article.NewsContent.Length > 150 ? article.NewsContent.Substring(0, 150) + "..." : article.NewsContent)
+                                }
+                            </p>
+                            <div class="mb-2">
+                                <small class="text-muted">
+                                    <strong>Category:</strong> @article.CategoryName<br>
+                                    <strong>Author:</strong> @article.CreatedByName<br>
+                                    <strong>Date:</strong> @article.CreatedDate?.ToString("MMM dd, yyyy")
+                                </small>
+                            </div>
+                            @if (article.Tags != null && article.Tags.Any())
+                            {
+                                <div class="mb-2">
+                                    @foreach (var tag in article.Tags.Take(3))
+                                    {
+                                        <span class="badge bg-secondary me-1">@tag.TagName</span>
+                                    }
+                                </div>
+                            }
+                        </div>
+                        <div class="card-footer bg-transparent">
+                            <a href="/NewsArticles/Details?id=@article.NewsArticleId" class="btn btn-primary btn-sm">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-12">
+                <div class="alert alert-info text-center">
+                    <h4>No news articles found</h4>
+                    <p>@(string.IsNullOrEmpty(Model.SearchTerm) ? "There are no active news articles available at the moment." : $"No articles found matching '{Model.SearchTerm}'.")</p>
+                </div>
+            </div>
+        }
+    </div>
+
+    <!-- Pagination -->
+    @if (Model.TotalPages > 1)
+    {
+        <nav aria-label="News pagination">
+            <ul class="pagination justify-content-center">
+                @for (int i = 1; i <= Model.TotalPages; i++)
+                {
+                    <li class="page-item @(i == Model.CurrentPage ? "active" : "")">
+                        <a class="page-link" href="?page=@i&searchTerm=@Model.SearchTerm">@i</a>
+                    </li>
+                }
+            </ul>
+        </nav>
+    }
+</div>
+
+<!-- Login Modal -->
+<div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="loginModalLabel">Login</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <form method="post" asp-page-handler="Login">
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label for="usernameOrEmail" class="form-label">Username or Email</label>
+                        <input type="text" class="form-control" id="usernameOrEmail" name="UsernameOrEmail" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="password" name="password" required>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Login</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

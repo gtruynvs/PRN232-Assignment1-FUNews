@@ -1,0 +1,26 @@
+@page "{id:int}"
+@model FUNews.RpWeb.Pages.Categories.DeleteModel
+@{
+    ViewData["Title"] = "Delete Category";
+}
+
+<div class="container">
+    <div class="row mb-4">
+        <div class="col-12 d-flex justify-content-between align-items-center">
+            <h2 class="mb-0">Delete Category</h2>
+            <a asp-page="Index" class="btn btn-outline-secondary">Back</a>
+        </div>
+    </div>
+
+    <div class="alert alert-warning">
+        Are you sure you want to delete this category?
+    </div>
+
+    <form method="post">
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn btn-danger">Delete</button>
+        <a asp-page="Index" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>
+
+

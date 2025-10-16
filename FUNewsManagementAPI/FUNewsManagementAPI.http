@@ -1,0 +1,118 @@
+@FUNewsManagementAPI_HostAddress = https://localhost:7000
+
+### Get all categories
+GET {{FUNewsManagementAPI_HostAddress}}/api/categories
+Accept: application/json
+
+### Get category by ID
+GET {{FUNewsManagementAPI_HostAddress}}/api/categories/1
+Accept: application/json
+
+### Create a new category
+POST {{FUNewsManagementAPI_HostAddress}}/api/categories
+Content-Type: application/json
+
+{
+  "categoryName": "Technology",
+  "categoryDesciption": "Technology news and updates",
+  "isActive": true
+}
+
+### Update category
+PUT {{FUNewsManagementAPI_HostAddress}}/api/categories/1
+Content-Type: application/json
+
+{
+  "categoryName": "Updated Technology",
+  "categoryDesciption": "Updated technology news and updates",
+  "isActive": true
+}
+
+### Search categories
+GET {{FUNewsManagementAPI_HostAddress}}/api/categories/search?keyword=tech
+Accept: application/json
+
+### Get all news articles
+GET {{FUNewsManagementAPI_HostAddress}}/api/newsarticles
+Accept: application/json
+
+### Get news article by ID
+GET {{FUNewsManagementAPI_HostAddress}}/api/newsarticles/NEWS001
+Accept: application/json
+
+### Create a new news article
+POST {{FUNewsManagementAPI_HostAddress}}/api/newsarticles
+Content-Type: application/json
+
+{
+  "newsArticleId": "NEWS001",
+  "newsTitle": "AI Breakthrough",
+  "headline": "Major AI advancement announced",
+  "newsContent": "Detailed content about the AI breakthrough...",
+  "newsSource": "Tech News",
+  "categoryId": 1,
+  "newsStatus": true,
+  "createdById": 1,
+  "tagIds": [1, 2]
+}
+
+### Search news articles
+GET {{FUNewsManagementAPI_HostAddress}}/api/newsarticles/search?keyword=AI
+Accept: application/json
+
+### Get active news articles
+GET {{FUNewsManagementAPI_HostAddress}}/api/newsarticles/active
+Accept: application/json
+
+### Get all tags
+GET {{FUNewsManagementAPI_HostAddress}}/api/tags
+Accept: application/json
+
+### Create a new tag
+POST {{FUNewsManagementAPI_HostAddress}}/api/tags
+Content-Type: application/json
+
+{
+  "tagName": "Artificial Intelligence",
+  "note": "AI related content"
+}
+
+### Get all system accounts
+GET {{FUNewsManagementAPI_HostAddress}}/api/systemaccounts
+Accept: application/json
+
+### Create a new system account
+POST {{FUNewsManagementAPI_HostAddress}}/api/systemaccounts
+Content-Type: application/json
+
+{
+  "accountName": "John Doe",
+  "accountEmail": "john.doe@example.com",
+  "accountPassword": "password123",
+  "accountRole": 1
+}
+
+### Login
+POST {{FUNewsManagementAPI_HostAddress}}/api/systemaccounts/login
+Content-Type: application/json
+
+{
+  "email": "john.doe@example.com",
+  "password": "password123"
+}
+
+### Delete category
+DELETE {{FUNewsManagementAPI_HostAddress}}/api/categories/1
+Accept: application/json
+
+### Delete news article
+DELETE {{FUNewsManagementAPI_HostAddress}}/api/newsarticles/NEWS001
+Accept: application/json
+
+### Delete tag
+DELETE {{FUNewsManagementAPI_HostAddress}}/api/tags/1
+Accept: application/json
+
+### Delete system account
+DELETE {{FUNewsManagementAPI_HostAddress}}/api/systemaccounts/1
+Accept: application/json

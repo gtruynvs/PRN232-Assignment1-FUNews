@@ -1,0 +1,116 @@
+@model List<FUNewsManagementWeb.Models.NewsArticleViewModel>
+
+@{
+    ViewData["Title"] = "Search Results";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="row">
+    <div class="col-12">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2><i class="fas fa-search me-2"></i>Search Results</h2>
+            <div class="d-flex">
+                <form asp-action="Search" method="get" class="d-flex">
+                    <input name="keyword" class="form-control me-2" placeholder="Search news..." value="@ViewBag.SearchKeyword" />
+                    <button type="submit" class="btn btn-outline-primary">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+        
+        @if (!string.IsNullOrEmpty(ViewBag.SearchKeyword as string))
+        {
+            <p class="text-muted">Search results for "<strong>@ViewBag.SearchKeyword</strong>"</p>
+        }
+    </div>
+</div>
+
+@if (Model != null && Model.Any())
+{
+    <div class="row">
+        @foreach (var news in Model)
+        {
+            <div class="col-md-6 col-lg-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <a asp-action="NewsDetails" asp-route-id="@news.NewsArticleId" class="text-decoration-none">
+                                @news.Headline
+                            </a>
+                        </h5>
+                        @if (!string.IsNullOrEmpty(news.NewsTitle))
+                        {
+                            <h6 class="card-subtitle mb-2 text-muted">@news.NewsTitle</h6>
+                        }
+                        <p class="card-text">
+                            @if (!string.IsNullOrEmpty(news.NewsContent))
+                            {
+                                @(news.NewsContent.Length > 150 ? news.NewsContent.Substring(0, 150) + "..." : news.NewsContent)
+                            }
+                        </p>
+                        <div class="card-text">
+                            <small class="text-muted">
+                                <i class="fas fa-calendar me-1"></i>
+                                @news.CreatedDate?.ToString("MMM dd, yyyy")
+                                @if (!string.IsNullOrEmpty(news.CreatedByName))
+                                {
+                                    <span class="ms-2">
+                                        <i class="fas fa-user me-1"></i>@news.CreatedByName
+                                    </span>
+                                }
+                            </small>
+                        </div>
+                        @if (!string.IsNullOrEmpty(news.CategoryName))
+                        {
+                            <span class="badge bg-primary">@news.CategoryName</span>
+                        }
+                        @if (news.Tags != null && news.Tags.Any())
+                        {
+                            @foreach (var tag in news.Tags.Take(3))
+                            {
+                                <span class="badge bg-secondary me-1">@tag.TagName</span>
+                            }
+                        }
+                    </div>
+                    <div class="card-footer">
+                        <a asp-action="NewsDetails" asp-route-id="@news.NewsArticleId" class="btn btn-outline-primary btn-sm">
+                            <i class="fas fa-eye me-1"></i>Read More
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+    
+    <div class="row">
+        <div class="col-12">
+            <div class="text-center">
+                <p class="text-muted">Found @Model.Count result(s)</p>
+            </div>
+        </div>
+    </div>
+}
+else
+{
+    <div class="row">
+        <div class="col-12">
+            <div class="text-center py-5">
+                <i class="fas fa-search fa-3x text-muted mb-3"></i>
+                <h4 class="text-muted">No results found</h4>
+                @if (!string.IsNullOrEmpty(ViewBag.SearchKeyword as string))
+                {
+                    <p class="text-muted">No results found for "@ViewBag.SearchKeyword"</p>
+                    <p class="text-muted">Try different keywords or check your spelling.</p>
+                }
+                else
+                {
+                    <p class="text-muted">Enter a search term to find news articles.</p>
+                }
+                <a asp-action="Index" class="btn btn-primary">
+                    <i class="fas fa-arrow-left me-1"></i>Back to All News
+                </a>
+            </div>
+        </div>
+    </div>
+}

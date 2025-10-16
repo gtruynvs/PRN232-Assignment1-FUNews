@@ -1,0 +1,148 @@
+@model FUNewsManagementWeb.Models.NewsArticleViewModel
+
+@{
+    ViewData["Title"] = Model.Headline;
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="row">
+    <div class="col-12">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a asp-action="Index">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">@Model.Headline</li>
+            </ol>
+        </nav>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-8">
+        <article class="card">
+            <div class="card-body">
+                <h1 class="card-title">@Model.Headline</h1>
+                
+                @if (!string.IsNullOrEmpty(Model.NewsTitle))
+                {
+                    <h2 class="card-subtitle text-muted mb-3">@Model.NewsTitle</h2>
+                }
+
+                <div class="card-text mb-3">
+                    <small class="text-muted">
+                        <i class="fas fa-calendar me-1"></i>
+                        @Model.CreatedDate?.ToString("MMMM dd, yyyy")
+                        @if (!string.IsNullOrEmpty(Model.CreatedByName))
+                        {
+                            <span class="ms-3">
+                                <i class="fas fa-user me-1"></i>By @Model.CreatedByName
+                            </span>
+                        }
+                        @if (!string.IsNullOrEmpty(Model.CategoryName))
+                        {
+                            <span class="ms-3">
+                                <i class="fas fa-tag me-1"></i>@Model.CategoryName
+                            </span>
+                        }
+                    </small>
+                </div>
+
+                @if (!string.IsNullOrEmpty(Model.NewsContent))
+                {
+                    <div class="news-content">
+                        @Html.Raw(Model.NewsContent.Replace("\n", "<br/>"))
+                    </div>
+                }
+
+                @if (!string.IsNullOrEmpty(Model.NewsSource))
+                {
+                    <div class="mt-4">
+                        <strong>Source:</strong> @Model.NewsSource
+                    </div>
+                }
+
+                @if (Model.Tags != null && Model.Tags.Any())
+                {
+                    <div class="mt-4">
+                        <strong>Tags:</strong>
+                        @foreach (var tag in Model.Tags)
+                        {
+                            <span class="badge bg-secondary me-1">@tag.TagName</span>
+                        }
+                    </div>
+                }
+            </div>
+        </article>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-info-circle me-2"></i>Article Information</h5>
+            </div>
+            <div class="card-body">
+                <p><strong>Status:</strong> 
+                    @if (Model.NewsStatus == true)
+                    {
+                        <span class="badge bg-success">Active</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-secondary">Inactive</span>
+                    }
+                </p>
+                
+                @if (Model.CreatedDate.HasValue)
+                {
+                    <p><strong>Created:</strong> @Model.CreatedDate.Value.ToString("MMM dd, yyyy HH:mm")</p>
+                }
+                
+                @if (Model.ModifiedDate.HasValue)
+                {
+                    <p><strong>Last Modified:</strong> @Model.ModifiedDate.Value.ToString("MMM dd, yyyy HH:mm")</p>
+                }
+                
+                @if (!string.IsNullOrEmpty(Model.CreatedByName))
+                {
+                    <p><strong>Author:</strong> @Model.CreatedByName</p>
+                }
+                
+                @if (!string.IsNullOrEmpty(Model.CategoryName))
+                {
+                    <p><strong>Category:</strong> @Model.CategoryName</p>
+                }
+            </div>
+        </div>
+        
+        <div class="card mt-3">
+            <div class="card-header">
+                <h5><i class="fas fa-share me-2"></i>Actions</h5>
+            </div>
+            <div class="card-body">
+                <div class="d-grid gap-2">
+                    <a asp-action="Index" class="btn btn-outline-primary">
+                        <i class="fas fa-arrow-left me-2"></i>Back to News
+                    </a>
+                    <a asp-action="Search" asp-route-keyword="@Model.CategoryName" class="btn btn-outline-secondary">
+                        <i class="fas fa-search me-2"></i>More in @Model.CategoryName
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .news-content {
+        line-height: 1.6;
+        font-size: 1.1rem;
+    }
+    
+    .news-content h1, .news-content h2, .news-content h3 {
+        margin-top: 1.5rem;
+        margin-bottom: 1rem;
+    }
+    
+    .news-content p {
+        margin-bottom: 1rem;
+    }
+</style>

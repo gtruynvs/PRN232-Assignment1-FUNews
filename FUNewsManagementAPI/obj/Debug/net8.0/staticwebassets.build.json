@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "XYdIsibSO4YH+iWhrd7jd0GQmO2+G0JisQtnqaoySzw=",
+  "Source": "FUNewsManagementAPI",
+  "BasePath": "_content/FUNewsManagementAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

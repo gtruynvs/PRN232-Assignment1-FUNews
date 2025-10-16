@@ -1,0 +1,68 @@
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.csproj.AssemblyReference.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.AssemblyInfoInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.AssemblyInfo.cs
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.csproj.CoreCompileInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.MvcApplicationPartsAssemblyInfo.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.RazorAssemblyInfo.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.RazorAssemblyInfo.cs
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\bin\Debug\net8.0\appsettings.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\bin\Debug\net8.0\FUNews.RpWeb.staticwebassets.endpoints.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\bin\Debug\net8.0\FUNews.RpWeb.exe
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\bin\Debug\net8.0\FUNews.RpWeb.deps.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\bin\Debug\net8.0\FUNews.RpWeb.runtimeconfig.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\bin\Debug\net8.0\FUNews.RpWeb.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\bin\Debug\net8.0\FUNews.RpWeb.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\scopedcss\bundle\FUNews.RpWeb.styles.css
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets.build.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets.development.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets\msbuild.FUNews.RpWeb.Microsoft.AspNetCore.StaticWebAssets.props
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets\msbuild.FUNews.RpWeb.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets\msbuild.build.FUNews.RpWeb.props
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.FUNews.RpWeb.props
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.FUNews.RpWeb.props
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets.pack.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\FUNews.R.6C9ED34D.Up2Date
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\refint\FUNews.RpWeb.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.genruntimeconfig.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\ref\FUNews.RpWeb.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\bin\Debug\net8.0\FUNews.RpWeb.staticwebassets.runtime.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\Test-FUNEWSSSS\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\bin\Debug\net8.0\appsettings.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\bin\Debug\net8.0\FUNews.RpWeb.staticwebassets.endpoints.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\bin\Debug\net8.0\FUNews.RpWeb.staticwebassets.runtime.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\bin\Debug\net8.0\FUNews.RpWeb.exe
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\bin\Debug\net8.0\FUNews.RpWeb.deps.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\bin\Debug\net8.0\FUNews.RpWeb.runtimeconfig.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\bin\Debug\net8.0\FUNews.RpWeb.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\bin\Debug\net8.0\FUNews.RpWeb.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.csproj.AssemblyReference.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.AssemblyInfoInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.AssemblyInfo.cs
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.csproj.CoreCompileInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.MvcApplicationPartsAssemblyInfo.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.RazorAssemblyInfo.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.RazorAssemblyInfo.cs
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\scopedcss\bundle\FUNews.RpWeb.styles.css
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets.build.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets.development.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets\msbuild.FUNews.RpWeb.Microsoft.AspNetCore.StaticWebAssets.props
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets\msbuild.FUNews.RpWeb.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets\msbuild.build.FUNews.RpWeb.props
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.FUNews.RpWeb.props
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.FUNews.RpWeb.props
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets.pack.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\FUNews.R.6C9ED34D.Up2Date
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\refint\FUNews.RpWeb.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\FUNews.RpWeb.genruntimeconfig.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\FUNews.RpWeb\obj\Debug\net8.0\ref\FUNews.RpWeb.dll

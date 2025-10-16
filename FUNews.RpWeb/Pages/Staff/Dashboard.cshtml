@@ -1,0 +1,138 @@
+@page
+@model FUNews.RpWeb.Pages.Staff.DashboardModel
+@inject FUNews.RpWeb.Services.ViewAuthenticationService AuthService
+@{
+    ViewData["Title"] = "Staff Dashboard";
+}
+
+<div class="container-fluid">
+    <div class="row mb-4">
+        <div class="col-12">
+            <h2>Staff Dashboard</h2>
+            <p class="text-muted">Welcome, @AuthService.GetUserName(ViewContext.HttpContext)</p>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-3 mb-4">
+            <div class="card bg-primary text-white">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <h4>@Model.MyArticles</h4>
+                            <p class="mb-0">My Articles</p>
+                        </div>
+                        <div class="align-self-center">
+                            <i class="fas fa-newspaper fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="card bg-success text-white">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <h4>@Model.ActiveArticles</h4>
+                            <p class="mb-0">Active Articles</p>
+                        </div>
+                        <div class="align-self-center">
+                            <i class="fas fa-check-circle fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="card bg-info text-white">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <h4>@Model.TotalCategories</h4>
+                            <p class="mb-0">Categories</p>
+                        </div>
+                        <div class="align-self-center">
+                            <i class="fas fa-tags fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="card bg-warning text-white">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <h4>@Model.TotalTags</h4>
+                            <p class="mb-0">Tags</p>
+                        </div>
+                        <div class="align-self-center">
+                            <i class="fas fa-hashtag fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header">
+                    <h5>Quick Actions</h5>
+                </div>
+                <div class="card-body">
+                    <div class="d-grid gap-2">
+                        <a href="/NewsArticles/Create" class="btn btn-primary">
+                            <i class="fas fa-plus"></i> Create News Article
+                        </a>
+                        <a href="/Categories/Index" class="btn btn-info">
+                            <i class="fas fa-tags"></i> Manage Categories
+                        </a>
+                        <a href="/Staff/Profile" class="btn btn-success">
+                            <i class="fas fa-user-edit"></i> My Profile
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header">
+                    <h5>My Recent Articles</h5>
+                </div>
+                <div class="card-body">
+                    @if (Model.MyRecentArticles != null && Model.MyRecentArticles.Any())
+                    {
+                        @foreach (var article in Model.MyRecentArticles.Take(5))
+                        {
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <div>
+                                    <strong>@article.NewsTitle</strong><br>
+                                    <small class="text-muted">@article.CreatedDate?.ToString("MMM dd, yyyy")</small>
+                                </div>
+                                <div>
+                                    <span class="badge @(article.NewsStatus == true ? "bg-success" : "bg-secondary")">
+                                        @(article.NewsStatus == true ? "Active" : "Inactive")
+                                    </span>
+                                    <a href="/NewsArticles/Details?id=@article.NewsArticleId" class="btn btn-sm btn-outline-primary ms-1">
+                                        View
+                                    </a>
+                                </div>
+                            </div>
+                        }
+                    }
+                    else
+                    {
+                        <p class="text-muted">No articles created yet</p>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

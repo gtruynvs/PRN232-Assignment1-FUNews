@@ -1,0 +1,60 @@
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\DataAccessObjects\bin\Debug\net8.0\DataAccessObjects.deps.json
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\DataAccessObjects\bin\Debug\net8.0\DataAccessObjects.dll
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\DataAccessObjects\bin\Debug\net8.0\DataAccessObjects.pdb
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\DataAccessObjects\bin\Debug\net8.0\BusinessObjects.dll
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\DataAccessObjects\bin\Debug\net8.0\BusinessObjects.pdb
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.csproj.AssemblyReference.cache
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.AssemblyInfoInputs.cache
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.AssemblyInfo.cs
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.csproj.CoreCompileInputs.cache
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAcce.79975846.Up2Date
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.dll
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\refint\DataAccessObjects.dll
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.pdb
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\ref\DataAccessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\DataAccessObjects\bin\Debug\net8.0\DataAccessObjects.deps.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\DataAccessObjects\bin\Debug\net8.0\DataAccessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\DataAccessObjects\bin\Debug\net8.0\DataAccessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\DataAccessObjects\bin\Debug\net8.0\BusinessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\DataAccessObjects\bin\Debug\net8.0\BusinessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.csproj.AssemblyReference.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.AssemblyInfoInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.AssemblyInfo.cs
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.csproj.CoreCompileInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAcce.79975846.Up2Date
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\refint\DataAccessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\ref\DataAccessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\DataAccessObjects\bin\Debug\net8.0\DataAccessObjects.deps.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\DataAccessObjects\bin\Debug\net8.0\DataAccessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\DataAccessObjects\bin\Debug\net8.0\DataAccessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\DataAccessObjects\bin\Debug\net8.0\BusinessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\DataAccessObjects\bin\Debug\net8.0\BusinessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.csproj.AssemblyReference.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.AssemblyInfoInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.AssemblyInfo.cs
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.csproj.CoreCompileInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAcce.79975846.Up2Date
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\refint\DataAccessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\DataAccessObjects\obj\Debug\net8.0\ref\DataAccessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\DataAccessObjects\bin\Debug\net8.0\DataAccessObjects.deps.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\DataAccessObjects\bin\Debug\net8.0\DataAccessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\DataAccessObjects\bin\Debug\net8.0\DataAccessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\DataAccessObjects\bin\Debug\net8.0\BusinessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\DataAccessObjects\bin\Debug\net8.0\BusinessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.csproj.AssemblyReference.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.AssemblyInfoInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.AssemblyInfo.cs
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.csproj.CoreCompileInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\DataAccessObjects\obj\Debug\net8.0\DataAcce.79975846.Up2Date
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\DataAccessObjects\obj\Debug\net8.0\refint\DataAccessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\DataAccessObjects\obj\Debug\net8.0\DataAccessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\DataAccessObjects\obj\Debug\net8.0\ref\DataAccessObjects.dll

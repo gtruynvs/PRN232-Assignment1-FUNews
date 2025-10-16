@@ -1,0 +1,135 @@
+@page
+@model FUNews.RpWeb.Pages.NewsArticles.IndexModel
+@{
+    ViewData["Title"] = "News Articles Management";
+}
+
+<div class="container-fluid">
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="d-flex justify-content-between align-items-center">
+                <h2>News Articles Management</h2>
+                <a asp-page="Create" class="btn btn-primary">
+                    <i class="fas fa-plus"></i> Create New Article
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Search Section -->
+    <div class="row mb-4">
+        <div class="col-md-6">
+            <form method="get" class="d-flex">
+                <input type="hidden" name="sortBy" value="@Model.SortBy" />
+                <input type="hidden" name="sortOrder" value="@Model.SortOrder" />
+                <input type="text" name="searchTerm" class="form-control me-2" placeholder="Search articles..." value="@Model.SearchTerm">
+                <button type="submit" class="btn btn-outline-primary">Search</button>
+            </form>
+        </div>
+        <div class="col-md-6">
+            <div class="d-flex justify-content-end align-items-center">
+                <span class="me-2">Sort by:</span>
+                <div class="btn-group" role="group">
+                    <a href="?sortBy=Id&sortOrder=@(Model.SortBy == "Id" && Model.SortOrder == "asc" ? "desc" : "asc")&searchTerm=@Model.SearchTerm" 
+                       class="btn btn-sm @(Model.SortBy == "Id" ? "btn-primary" : "btn-outline-primary")">
+                        ID @if(Model.SortBy == "Id") { <i class="fas fa-sort-@(Model.SortOrder == "asc" ? "up" : "down")"></i> }
+                    </a>
+                    <a href="?sortBy=Name&sortOrder=@(Model.SortBy == "Name" && Model.SortOrder == "asc" ? "desc" : "asc")&searchTerm=@Model.SearchTerm" 
+                       class="btn btn-sm @(Model.SortBy == "Name" ? "btn-primary" : "btn-outline-primary")">
+                        Name @if(Model.SortBy == "Name") { <i class="fas fa-sort-@(Model.SortOrder == "asc" ? "up" : "down")"></i> }
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- News Articles Table -->
+    <div class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-body">
+                    @if (Model.NewsArticles != null && Model.NewsArticles.Any())
+                    {
+                        <div class="table-responsive">
+                            <table class="table table-striped table-hover">
+                                <thead class="table-dark">
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Title</th>
+                                        <th>Headline</th>
+                                        <th>Category</th>
+                                        <th>Author</th>
+                                        <th>Status</th>
+                                        <th>Created Date</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var article in Model.NewsArticles)
+                                    {
+                                        <tr>
+                                            <td>@article.NewsArticleId</td>
+                                            <td>
+                                                <div class="text-truncate" style="max-width: 200px;" title="@article.NewsTitle">
+                                                    @article.NewsTitle
+                                                </div>
+                                            </td>
+                                            <td>
+                                                <div class="text-truncate" style="max-width: 150px;" title="@article.Headline">
+                                                    @article.Headline
+                                                </div>
+                                            </td>
+                                            <td>@article.CategoryName</td>
+                                            <td>@article.CreatedByName</td>
+                                            <td>
+                                                <span class="badge @(article.NewsStatus == true ? "bg-success" : "bg-secondary")">
+                                                    @(article.NewsStatus == true ? "Active" : "Inactive")
+                                                </span>
+                                            </td>
+                                            <td>@article.CreatedDate?.ToString("MMM dd, yyyy")</td>
+                                            <td>
+                                                <div class="btn-group" role="group">
+                                                    <a asp-page="Details" asp-route-id="@article.NewsArticleId" class="btn btn-sm btn-outline-info">
+                                                        <i class="fas fa-eye"></i>
+                                                    </a>
+                                                    <a asp-page="Edit" asp-route-id="@article.NewsArticleId" class="btn btn-sm btn-outline-warning">
+                                                        <i class="fas fa-edit"></i>
+                                                    </a>
+                                                    <a asp-page="Delete" asp-route-id="@article.NewsArticleId" class="btn btn-sm btn-outline-danger">
+                                                        <i class="fas fa-trash"></i>
+                                                    </a>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <!-- Pagination -->
+                        @if (Model.TotalPages > 1)
+                        {
+                            <nav aria-label="News articles pagination">
+                                <ul class="pagination justify-content-center">
+                                    @for (int i = 1; i <= Model.TotalPages; i++)
+                                    {
+                                        <li class="page-item @(i == Model.CurrentPage ? "active" : "")">
+                                            <a class="page-link" href="?page=@i&searchTerm=@Model.SearchTerm&sortBy=@Model.SortBy&sortOrder=@Model.SortOrder">@i</a>
+                                        </li>
+                                    }
+                                </ul>
+                            </nav>
+                        }
+                    }
+                    else
+                    {
+                        <div class="alert alert-info text-center">
+                            <h4>No news articles found</h4>
+                            <p>@(string.IsNullOrEmpty(Model.SearchTerm) ? "There are no news articles available." : $"No articles found matching '{Model.SearchTerm}'.")</p>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

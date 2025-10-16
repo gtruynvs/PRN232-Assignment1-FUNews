@@ -1,0 +1,53 @@
+### OData over /api tests (EnableQuery on base GET)
+
+@baseUrl = http://localhost:7000
+
+### NewsArticles - basic
+GET {{baseUrl}}/api/NewsArticles?$top=5
+Accept: application/json
+
+### NewsArticles - filter active, order by date desc, top 10
+GET {{baseUrl}}/api/NewsArticles?$filter=NewsStatus eq true&$orderby=CreatedDate desc&$top=10
+Accept: application/json
+
+### NewsArticles - contains title, select limited fields
+GET {{baseUrl}}/api/NewsArticles?$filter=contains(NewsTitle,'news')&$select=NewsArticleId,NewsTitle,CreatedDate
+Accept: application/json
+
+### NewsArticles - expand Category and Tags
+GET {{baseUrl}}/api/NewsArticles?$expand=Category,Tags&$top=5
+Accept: application/json
+
+### NewsArticles - pagination
+GET {{baseUrl}}/api/NewsArticles?$skip=5&$top=5&$orderby=CreatedDate desc
+Accept: application/json
+
+### NewsArticles - date range
+GET {{baseUrl}}/api/NewsArticles?$filter=CreatedDate ge 2024-01-01T00:00:00Z and CreatedDate le 2024-12-31T23:59:59Z&$select=NewsArticleId,CreatedDate
+Accept: application/json
+
+### Categories - expand parent, limit fields
+GET {{baseUrl}}/api/Categories?$expand=ParentCategory&$select=CategoryId,CategoryName,ParentCategory&$top=10
+Accept: application/json
+
+### Categories - only active
+GET {{baseUrl}}/api/Categories?$filter=IsActive eq true&$orderby=CategoryName asc
+Accept: application/json
+
+### Tags - order by name asc and page
+GET {{baseUrl}}/api/Tags?$orderby=TagName asc&$skip=0&$top=20
+Accept: application/json
+
+### SystemAccounts - filter by role (1 = Staff)
+GET {{baseUrl}}/api/SystemAccounts?$filter=AccountRole eq 1&$select=AccountId,AccountName,AccountRole
+Accept: application/json
+
+### SystemAccounts - select first 3
+GET {{baseUrl}}/api/SystemAccounts?$top=3&$orderby=AccountName asc
+Accept: application/json
+
+### NewsArticles - complex combined
+GET {{baseUrl}}/api/NewsArticles?$filter=NewsStatus eq true and contains(Headline,'FU')&$expand=Category,Tags&$select=NewsArticleId,NewsTitle,Category,Tags&$orderby=CreatedDate desc&$skip=0&$top=5
+Accept: application/json
+
+

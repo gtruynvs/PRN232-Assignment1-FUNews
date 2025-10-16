@@ -1,0 +1,169 @@
+@page
+@model FUNews.RpWeb.Pages.Admin.DashboardModel
+@inject FUNews.RpWeb.Services.ViewAuthenticationService AuthService
+@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<div class="container-fluid">
+    <div class="row mb-4">
+        <div class="col-12">
+            <h2>Admin Dashboard</h2>
+            <p class="text-muted">Welcome, @AuthService.GetUserName(ViewContext.HttpContext)</p>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-3 mb-4">
+            <div class="card bg-primary text-white">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <h4>@Model.TotalNewsArticles</h4>
+                            <p class="mb-0">Total Articles</p>
+                        </div>
+                        <div class="align-self-center">
+                            <i class="fas fa-newspaper fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="card bg-success text-white">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <h4>@Model.ActiveNewsArticles</h4>
+                            <p class="mb-0">Active Articles</p>
+                        </div>
+                        <div class="align-self-center">
+                            <i class="fas fa-check-circle fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="card bg-info text-white">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <h4>@Model.TotalAccounts</h4>
+                            <p class="mb-0">Total Accounts</p>
+                        </div>
+                        <div class="align-self-center">
+                            <i class="fas fa-users fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3 mb-4">
+            <div class="card bg-warning text-white">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <h4>@Model.TotalCategories</h4>
+                            <p class="mb-0">Categories</p>
+                        </div>
+                        <div class="align-self-center">
+                            <i class="fas fa-tags fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-4">
+            <div class="card bg-secondary text-white">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <h4>@Model.SelectedDayCount</h4>
+                            <p class="mb-0">Posts on @Model.SelectedDate.ToString("yyyy-MM-dd")</p>
+                        </div>
+                        <div class="align-self-center">
+                            <i class="fas fa-calendar-day fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 mb-4">
+            <div class="card bg-dark text-white">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <h4>@Model.SelectedMonthCount</h4>
+                            <p class="mb-0">Posts in @Model.SelectedDate.ToString("yyyy-MM")</p>
+                        </div>
+                        <div class="align-self-center">
+                            <i class="fas fa-calendar-alt fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header">
+                    <div class="d-flex justify-content-between align-items-center w-100">
+                        <h5 class="mb-0">Quick Actions</h5>
+                        <form method="get" class="d-flex align-items-center">
+                            <input type="date" name="selectedDate" class="form-control form-control-sm me-2" value="@Model.SelectedDate.ToString("yyyy-MM-dd")" />
+                            <button type="submit" class="btn btn-sm btn-outline-light">Search by day</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="d-grid gap-2">
+                        <a href="/Admin/Accounts" class="btn btn-primary">
+                            <i class="fas fa-users"></i> Manage Accounts
+                        </a>
+                        <a href="/Admin/Reports" class="btn btn-info">
+                            <i class="fas fa-chart-bar"></i> View Reports
+                        </a>
+                        <a href="/NewsArticles/Create" class="btn btn-success">
+                            <i class="fas fa-plus"></i> Create News Article
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header">
+                    <h5>Recent News Articles</h5>
+                </div>
+                <div class="card-body">
+                    @if (Model.RecentArticles != null && Model.RecentArticles.Any())
+                    {
+                        @foreach (var article in Model.RecentArticles.Take(5))
+                        {
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <div>
+                                    <strong>@article.NewsTitle</strong><br>
+                                    <small class="text-muted">@article.CreatedDate?.ToString("MMM dd, yyyy")</small>
+                                </div>
+                                <a href="/NewsArticles/Details?id=@article.NewsArticleId" class="btn btn-sm btn-outline-primary">
+                                    View
+                                </a>
+                            </div>
+                        }
+                    }
+                    else
+                    {
+                        <p class="text-muted">No recent articles</p>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

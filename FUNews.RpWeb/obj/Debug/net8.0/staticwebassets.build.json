@@ -1,0 +1,20 @@
+{
+  "Version": 1,
+  "Hash": "cmQwbkiJxmDugAmx+zOFxQ1fvBiMzleurnNub4xVhNA=",
+  "Source": "FUNews.RpWeb",
+  "BasePath": "_content/FUNews.RpWeb",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "FUNews.RpWeb\\wwwroot",
+      "Source": "FUNews.RpWeb",
+      "ContentRoot": "D:\\UNIVERSITY\\Sem8\\PRN232\\CODE\\FUNewsManagementSystem-A1-TruyenVNG - Copy\\FUNews.RpWeb\\wwwroot\\",
+      "BasePath": "_content/FUNews.RpWeb",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [],
+  "Endpoints": []
+}

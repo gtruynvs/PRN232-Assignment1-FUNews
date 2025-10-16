@@ -1,0 +1,68 @@
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\Repositories\bin\Debug\net8.0\Repositories.deps.json
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\Repositories\bin\Debug\net8.0\Repositories.dll
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\Repositories\bin\Debug\net8.0\Repositories.pdb
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\Repositories\bin\Debug\net8.0\BusinessObjects.dll
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\Repositories\bin\Debug\net8.0\DataAccessObjects.dll
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\Repositories\bin\Debug\net8.0\BusinessObjects.pdb
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\Repositories\bin\Debug\net8.0\DataAccessObjects.pdb
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.csproj.AssemblyReference.cache
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfoInputs.cache
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfo.cs
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.csproj.CoreCompileInputs.cache
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\Reposito.787EC4B2.Up2Date
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.dll
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\refint\Repositories.dll
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.pdb
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\ref\Repositories.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\Repositories\bin\Debug\net8.0\Repositories.deps.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\Repositories\bin\Debug\net8.0\Repositories.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\Repositories\bin\Debug\net8.0\Repositories.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\Repositories\bin\Debug\net8.0\BusinessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\Repositories\bin\Debug\net8.0\DataAccessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\Repositories\bin\Debug\net8.0\BusinessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\Repositories\bin\Debug\net8.0\DataAccessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.csproj.AssemblyReference.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfoInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfo.cs
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.csproj.CoreCompileInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\Reposito.787EC4B2.Up2Date
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\refint\Repositories.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\Repositories\obj\Debug\net8.0\ref\Repositories.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\Repositories\bin\Debug\net8.0\Repositories.deps.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\Repositories\bin\Debug\net8.0\Repositories.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\Repositories\bin\Debug\net8.0\Repositories.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\Repositories\bin\Debug\net8.0\BusinessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\Repositories\bin\Debug\net8.0\DataAccessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\Repositories\bin\Debug\net8.0\BusinessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\Repositories\bin\Debug\net8.0\DataAccessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.csproj.AssemblyReference.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfoInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfo.cs
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.csproj.CoreCompileInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\Repositories\obj\Debug\net8.0\Reposito.787EC4B2.Up2Date
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\Repositories\obj\Debug\net8.0\refint\Repositories.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\Repositories\obj\Debug\net8.0\Repositories.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\Repositories\obj\Debug\net8.0\ref\Repositories.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\Repositories\bin\Debug\net8.0\Repositories.deps.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\Repositories\bin\Debug\net8.0\Repositories.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\Repositories\bin\Debug\net8.0\Repositories.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\Repositories\bin\Debug\net8.0\BusinessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\Repositories\bin\Debug\net8.0\DataAccessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\Repositories\bin\Debug\net8.0\BusinessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\Repositories\bin\Debug\net8.0\DataAccessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\Repositories\obj\Debug\net8.0\Repositories.csproj.AssemblyReference.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\Repositories\obj\Debug\net8.0\Repositories.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfoInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\Repositories\obj\Debug\net8.0\Repositories.AssemblyInfo.cs
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\Repositories\obj\Debug\net8.0\Repositories.csproj.CoreCompileInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\Repositories\obj\Debug\net8.0\Reposito.787EC4B2.Up2Date
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\Repositories\obj\Debug\net8.0\Repositories.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\Repositories\obj\Debug\net8.0\refint\Repositories.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\Repositories\obj\Debug\net8.0\Repositories.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\Repositories\obj\Debug\net8.0\ref\Repositories.dll

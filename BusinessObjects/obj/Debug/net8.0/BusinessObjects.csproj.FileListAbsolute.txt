@@ -1,0 +1,56 @@
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\BusinessObjects\bin\Debug\net8.0\BusinessObjects.deps.json
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\BusinessObjects\bin\Debug\net8.0\BusinessObjects.runtimeconfig.json
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\BusinessObjects\bin\Debug\net8.0\BusinessObjects.dll
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\BusinessObjects\bin\Debug\net8.0\BusinessObjects.pdb
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.AssemblyReference.cache
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfoInputs.cache
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfo.cs
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.CoreCompileInputs.cache
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.dll
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\refint\BusinessObjects.dll
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.pdb
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.genruntimeconfig.cache
+D:\UNIVERSITY\Sem7\PRN222\Code_Uni\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\ref\BusinessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\BusinessObjects\bin\Debug\net8.0\BusinessObjects.deps.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\BusinessObjects\bin\Debug\net8.0\BusinessObjects.runtimeconfig.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\BusinessObjects\bin\Debug\net8.0\BusinessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\BusinessObjects\bin\Debug\net8.0\BusinessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.AssemblyReference.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfoInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfo.cs
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.CoreCompileInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\refint\BusinessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.genruntimeconfig.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\PRN222-Assignment1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\ref\BusinessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\BusinessObjects\bin\Debug\net8.0\BusinessObjects.deps.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\BusinessObjects\bin\Debug\net8.0\BusinessObjects.runtimeconfig.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\BusinessObjects\bin\Debug\net8.0\BusinessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\BusinessObjects\bin\Debug\net8.0\BusinessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.AssemblyReference.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfoInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfo.cs
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.CoreCompileInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\refint\BusinessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\BusinessObjects.genruntimeconfig.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG\BusinessObjects\obj\Debug\net8.0\ref\BusinessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\BusinessObjects\bin\Debug\net8.0\BusinessObjects.deps.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\BusinessObjects\bin\Debug\net8.0\BusinessObjects.runtimeconfig.json
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\BusinessObjects\bin\Debug\net8.0\BusinessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\BusinessObjects\bin\Debug\net8.0\BusinessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.AssemblyReference.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\BusinessObjects\obj\Debug\net8.0\BusinessObjects.GeneratedMSBuildEditorConfig.editorconfig
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfoInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\BusinessObjects\obj\Debug\net8.0\BusinessObjects.AssemblyInfo.cs
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\BusinessObjects\obj\Debug\net8.0\BusinessObjects.csproj.CoreCompileInputs.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\BusinessObjects\obj\Debug\net8.0\BusinessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\BusinessObjects\obj\Debug\net8.0\refint\BusinessObjects.dll
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\BusinessObjects\obj\Debug\net8.0\BusinessObjects.pdb
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\BusinessObjects\obj\Debug\net8.0\BusinessObjects.genruntimeconfig.cache
+D:\UNIVERSITY\Sem8\PRN232\CODE\FUNewsManagementSystem-A1-TruyenVNG - Copy\BusinessObjects\obj\Debug\net8.0\ref\BusinessObjects.dll

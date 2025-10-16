@@ -1,0 +1,72 @@
+### OData Test Queries for FU News Management API
+
+### Base URL
+@baseUrl = https://localhost:7000
+
+### 1. Get all news articles using OData
+GET {{baseUrl}}/odata/NewsArticles
+Accept: application/json
+
+### 2. Get news articles with filtering (only active articles)
+GET {{baseUrl}}/odata/NewsArticles?$filter=NewsStatus eq true
+Accept: application/json
+
+### 3. Get news articles with ordering (by created date descending)
+GET {{baseUrl}}/odata/NewsArticles?$orderby=CreatedDate desc
+Accept: application/json
+
+### 4. Get news articles with paging (top 5)
+GET {{baseUrl}}/odata/NewsArticles?$top=5
+Accept: application/json
+
+### 5. Get news articles with specific fields only
+GET {{baseUrl}}/odata/NewsArticles?$select=NewsArticleId,NewsTitle,CreatedDate
+Accept: application/json
+
+### 6. Get news articles with expanded related entities
+GET {{baseUrl}}/odata/NewsArticles?$expand=Category,Tags,CreatedBy
+Accept: application/json
+
+### 7. Get news articles with complex filtering (title contains 'news')
+GET {{baseUrl}}/odata/NewsArticles?$filter=contains(NewsTitle,'news')
+Accept: application/json
+
+### 8. Get news articles with date range filtering
+GET {{baseUrl}}/odata/NewsArticles?$filter=CreatedDate ge 2024-01-01T00:00:00Z and CreatedDate le 2024-12-31T23:59:59Z
+Accept: application/json
+
+### 9. Get a specific news article by ID
+GET {{baseUrl}}/odata/NewsArticles('NEWS001')
+Accept: application/json
+
+### 10. Get all categories using OData
+GET {{baseUrl}}/odata/Categories
+Accept: application/json
+
+### 11. Get categories with filtering (only active)
+GET {{baseUrl}}/odata/Categories?$filter=IsActive eq true
+Accept: application/json
+
+### 12. Get all tags using OData
+GET {{baseUrl}}/odata/Tags
+Accept: application/json
+
+### 13. Get system accounts using OData
+GET {{baseUrl}}/odata/SystemAccounts
+Accept: application/json
+
+### 14. Get system accounts with role filtering
+GET {{baseUrl}}/odata/SystemAccounts?$filter=Role eq 1
+Accept: application/json
+
+### 15. Complex query: Get active news articles with category and tags expanded, ordered by date, top 10
+GET {{baseUrl}}/odata/NewsArticles?$filter=NewsStatus eq true&$expand=Category,Tags&$orderby=CreatedDate desc&$top=10
+Accept: application/json
+
+### 16. Count query: Get count of news articles
+GET {{baseUrl}}/odata/NewsArticles/$count
+Accept: application/json
+
+### 17. Count query with filtering: Get count of active news articles
+GET {{baseUrl}}/odata/NewsArticles/$count?$filter=NewsStatus eq true
+Accept: application/json

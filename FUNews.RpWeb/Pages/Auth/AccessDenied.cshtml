@@ -1,0 +1,20 @@
+@page
+@model FUNews.RpWeb.Pages.Auth.AccessDeniedModel
+@{
+    ViewData["Title"] = "Access Denied";
+}
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body text-center">
+                    <h4 class="text-danger">Access Denied</h4>
+                    <p>You don't have permission to access this resource.</p>
+                    <a href="/Auth/Login" class="btn btn-primary">Login</a>
+                    <a href="/Public/Index" class="btn btn-secondary">Home</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
